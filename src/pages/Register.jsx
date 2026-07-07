@@ -21,7 +21,7 @@ function Register() {
     }
   };
   return (
-    <div className="min-h-screen flex items-center justify-center bg-grey-100">
+    <div className="min-h-screen flex items-center justify-center bg-gray-100">
       <form
         onSubmit={handleRegister}
         className="bg-white p-6 rounded-xl shadow-96"
